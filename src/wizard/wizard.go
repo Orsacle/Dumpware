@@ -7,9 +7,9 @@ import (
 	"strconv"
 	"strings"
 
-	"gitlab.com/Orsacle/Dumpware/i18n"
-	"gitlab.com/Orsacle/Dumpware/src/catalog"
-	"gitlab.com/Orsacle/Dumpware/src/system"
+	"github.com/Orsacle/Dumpware/i18n"
+	"github.com/Orsacle/Dumpware/src/catalog"
+	"github.com/Orsacle/Dumpware/src/system"
 )
 
 var reader = bufio.NewReader(os.Stdin)
